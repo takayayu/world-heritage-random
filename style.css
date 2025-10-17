@@ -1,0 +1,54 @@
+body {
+  font-family: "Segoe UI", Roboto, sans-serif;
+  background-color: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  margin: 0;
+  padding: 2rem;
+}
+
+.card {
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 300px;
+}
+
+h2 {
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+.heritage-link {
+  display: block;
+  margin: 0.5rem 0;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  color: #fff;
+  background-color: #4CAF50;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+}
+
+.heritage-link:hover {
+  background-color: #45a049;
+}
+
+#random-btn {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: #2196F3;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#random-btn:hover {
+  background-color: #1976D2;
+}
